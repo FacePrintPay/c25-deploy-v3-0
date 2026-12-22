@@ -1,0 +1,14 @@
+{
+  "repo": "FacePrintPay/c25-deploy-v3-0",
+  "stack": [
+    ".json(4)",
+    ".md(3)",
+    ".yml(3)",
+    ".html(3)"
+  ],
+  "what_it_does": "[How the AiMetaverse Came to Life](https://aimetaverse.cloud) (`.aios/parental_context.json`)",
+  "file_count": 16,
+  "gh_pages_url": "https://faceprintpay.github.io/c25-deploy-v3-0/",
+  "total_recall_matches": [],
+  "synced_at": "2026-12-21T21:18:55.912541"
+}
